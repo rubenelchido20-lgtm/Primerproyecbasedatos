@@ -17,7 +17,7 @@ import com.model.Personal;
  */
 public class PersonalDAO {
     Conexion miConexion = new Conexion();
-    public List <Personal> consultar (){
+    public List <Personal> consultar () {
         
         List <Personal> lista = new ArrayList<>();
         String sql = "select * from personal ORDER BY idPersona;";              
